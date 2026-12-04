@@ -1,10 +1,9 @@
 {
-  "serverName": "TRAIL MC",
+  "serverName": "Trail MC",
   "serverIp": "play.trailmc.fun",
-  "bedrockPort": 25576,
-  "bedrockPlayersCanJoin": true, 
+  "bedrockPlayersCanJoin": false,
+  "bedrockPort": 19132,
   "discordLink": "https://discord.gg/trailmc",
   "logoPath": "trailmc.webp",
-  "defaultColour": "green",
-  "_defaultColourHelp": "Choose red, blue, yellow, purple, white, pink, or orange."
+  "defaultColour": "green"
 }
